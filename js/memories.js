@@ -9,14 +9,14 @@ const memories = [
         id: 1,
         type: "wish",
         value: "Rio de Janeiro besuchen",
-        score: 95
+        score: 50
     },
 
     {
         id: 2,
         type: "activity",
         value: "Wandern",
-        score: 75
+        score: 99
     },
 
     {
