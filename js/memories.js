@@ -5,28 +5,29 @@
 
 const memories = [
 
-    {
-        id: 1,
-        type: "wish",
-        value: "Rio de Janeiro besuchen",
-        score: 95
-    },
+   {
+    id: 1,
+    type: "wish",
+    value: "Rio de Janeiro besuchen",
+    sentence: "du Rio de Janeiro besuchen möchtest",
+    score: 95
+}
 
     {
-        id: 2,
-        type: "activity",
-        value: "Wandern",
-        sentence: "du gerne wanderst",
-        score: 99
-    },
+    id: 2,
+    type: "activity",
+    value: "Wandern",
+    sentence: "du gerne wanderst",
+    score: 75
+}
 
-    {
-        id: 3,
-        type: "interest",
-        value: "Bossa Nova",
-        score: 80
-    }
-
+   {
+    id: 3,
+    type: "interest",
+    value: "Bossa Nova",
+    sentence: "du Bossa Nova magst",
+    score: 80
+}
 ];
 
 // =====================================
