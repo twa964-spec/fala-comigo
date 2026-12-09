@@ -52,7 +52,7 @@ function buildMemorySentence(memory) {
 
         case "activity":
 
-            return `Du hast mir erzählt, dass du gerne ${memory.value} machst.`;
+            return `Du hast mir erzählt, dass ${memory.sentence}.`;
 
         case "interest":
 
