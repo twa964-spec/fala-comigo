@@ -1,21 +1,25 @@
+const topMemory = getTopMemory();
+
 const conversationFlow = [
- {
-   speaker: "camila",
-   text:
-   "Oi! 😊 Que bom te ver."
- },
 
- {
-  speaker: "camila",
-  text:
-  "Du hast mir erzählt, dass du " +
-  getTopMemory().value +
-  " möchtest."
-},
+    {
+        speaker: "camila",
+        text:
+        "Oi! 😊 Que bom te ver."
+    },
 
- {
-   speaker: "camila",
-   text:
-   "Was würdest du dort als Erstes machen?"
- }
+    {
+        speaker: "camila",
+        text:
+        "Du hast mir erzählt, dass " +
+        topMemory.value +
+        " wichtig für dich ist."
+    },
+
+    {
+        speaker: "camila",
+        text:
+        "Magst du mir mehr darüber erzählen?"
+    }
+
 ];
