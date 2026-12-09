@@ -17,7 +17,7 @@ const memories = [
         type: "activity",
         value: "Wandern",
         sentence: "du gerne wanderst",
-        score: 75
+        score: 99
     },
 
     {
