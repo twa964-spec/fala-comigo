@@ -111,11 +111,15 @@ function showScreen(screenId) {
     const activeScreen =
         document.getElementById(screenId);
 
-    if (activeScreen) {
+if (activeScreen) {
 
-        activeScreen.style.display = "block";
+    activeScreen.style.display = "block";
 
+    if(screenId === "conversation-screen"){
+        renderConversation();
     }
+
+}
 
 }
 
