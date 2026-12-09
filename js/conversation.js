@@ -1,1 +1,19 @@
-// Camila Conversation Engine V1
+const conversationFlow = [
+ {
+   speaker: "camila",
+   text:
+   "Oi! 😊 Que bom te ver."
+ },
+
+ {
+   speaker: "camila",
+   text:
+   "Du hast mir erzählt, dass du Rio besuchen möchtest."
+ },
+
+ {
+   speaker: "camila",
+   text:
+   "Was würdest du dort als Erstes machen?"
+ }
+];
