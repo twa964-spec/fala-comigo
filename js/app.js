@@ -118,3 +118,45 @@ function showScreen(screenId) {
     }
 
 }
+
+// =====================================
+// CONVERSATION RENDERING
+// =====================================
+
+function renderConversation() {
+
+    const container =
+        document.getElementById(
+            "conversation-history"
+        );
+
+    if (!container) return;
+
+    if (typeof conversationFlow === "undefined") {
+        return;
+    }
+
+    container.innerHTML = "";
+
+    conversationFlow.forEach(message => {
+
+        const bubble =
+            document.createElement("article");
+
+        bubble.classList.add(
+            message.speaker === "camila"
+            ? "camila-message"
+            : "user-message"
+        );
+
+        bubble.innerHTML = `
+            <p>${message.text}</p>
+        `;
+
+        container.appendChild(
+            bubble
+        );
+
+    });
+
+}
