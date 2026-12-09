@@ -10,10 +10,8 @@ const conversationFlow = [
 
     {
         speaker: "camila",
-        text:
-        "Du hast mir erzählt, dass " +
-        topMemory.value +
-        " wichtig für dich ist."
+    text:
+    buildMemorySentence(topMemory)
     },
 
     {
