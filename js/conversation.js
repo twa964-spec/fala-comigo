@@ -6,10 +6,12 @@ const conversationFlow = [
  },
 
  {
-   speaker: "camila",
-   text:
-   "Du hast mir erzählt, dass du Rio besuchen möchtest."
- },
+  speaker: "camila",
+  text:
+  "Du hast mir erzählt, dass du " +
+  getTopMemory().value +
+  " möchtest."
+},
 
  {
    speaker: "camila",
