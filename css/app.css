@@ -1,1 +1,328 @@
-/* Fala Comigo V5 Alpha */
+/* =========================================
+   FALA COMIGO V5 ALPHA
+   ========================================= */
+
+:root {
+
+    --brazil-green: #009c6b;
+    --brazil-green-dark: #007a54;
+    --brazil-blue: #2563eb;
+    --brazil-yellow: #f59e0b;
+
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --text: #1f2937;
+    --text-light: #6b7280;
+
+    --shadow:
+        0 10px 30px rgba(0,0,0,.08);
+
+    --radius: 24px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    line-height:1.5;
+}
+
+main{
+    width:100%;
+    max-width:430px;
+
+    margin:auto;
+
+    padding:20px;
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+
+#welcome-card{
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--brazil-green),
+            var(--brazil-green-dark)
+        );
+
+    color:white;
+
+    border-radius:var(--radius);
+
+    padding:24px;
+
+    margin-bottom:18px;
+
+    box-shadow:var(--shadow);
+}
+
+#welcome-card h1{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+/* =========================================
+   GENERIC CARDS
+   ========================================= */
+
+#brazil-card,
+#memory-card,
+#relationship-card{
+
+    background:var(--card);
+
+    border-radius:var(--radius);
+
+    padding:20px;
+
+    margin-bottom:16px;
+
+    box-shadow:var(--shadow);
+}
+
+/* Brazil Card */
+
+#brazil-card{
+    border-left:6px solid var(--brazil-green);
+}
+
+/* Memory Card */
+
+#memory-card{
+    border-left:6px solid #0ea5a4;
+}
+
+/* Relationship Card */
+
+#relationship-card{
+    border-left:6px solid var(--brazil-yellow);
+}
+
+/* =========================================
+   HEADINGS
+   ========================================= */
+
+h1{
+    font-size:28px;
+}
+
+h2{
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+h3{
+    margin-bottom:10px;
+}
+
+p{
+    margin-bottom:10px;
+}
+
+small{
+    color:var(--text-light);
+}
+
+/* =========================================
+   CTA BUTTON
+   ========================================= */
+
+#start-conversation{
+
+    width:100%;
+
+    background:var(--brazil-blue);
+
+    color:white;
+
+    border:none;
+
+    padding:18px;
+
+    border-radius:20px;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+#start-conversation:hover{
+    transform:translateY(-2px);
+}
+
+#start-conversation:active{
+    transform:scale(.98);
+}
+
+/* =========================================
+   CONVERSATION SCREEN
+   ========================================= */
+
+#conversation-screen,
+#relationship-hub,
+#memory-detail-screen{
+
+    display:block;
+
+    max-width:430px;
+
+    margin:auto;
+
+    padding:20px;
+}
+
+header{
+    margin-bottom:20px;
+}
+
+header button{
+
+    border:none;
+
+    background:none;
+
+    color:var(--brazil-blue);
+
+    font-weight:600;
+
+    margin-bottom:14px;
+
+    cursor:pointer;
+}
+
+.camila-message{
+
+    background:#e8f8f2;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    max-width:85%;
+
+    margin-bottom:14px;
+}
+
+.user-message{
+
+    background:var(--brazil-blue);
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    max-width:85%;
+
+    margin-left:auto;
+
+    margin-bottom:14px;
+}
+
+#conversation-input{
+
+    position:sticky;
+
+    bottom:16px;
+
+    margin-top:24px;
+}
+
+#conversation-input button{
+
+    width:100%;
+
+    background:var(--brazil-green);
+
+    color:white;
+
+    border:none;
+
+    padding:18px;
+
+    border-radius:20px;
+
+    font-size:16px;
+
+    font-weight:700;
+}
+
+/* =========================================
+   MEMORY LIST
+   ========================================= */
+
+ul{
+    list-style:none;
+}
+
+li{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    box-shadow:
+        0 6px 16px rgba(0,0,0,.05);
+}
+
+/* =========================================
+   MEMORY DETAIL
+   ========================================= */
+
+blockquote{
+
+    background:#f3f4f6;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    margin-top:10px;
+
+    font-style:italic;
+}
+
+/* =========================================
+   MOBILE POLISH
+   ========================================= */
+
+@media (max-width:480px){
+
+    main{
+        padding:16px;
+    }
+
+    h1{
+        font-size:26px;
+    }
+
+    h2{
+        font-size:18px;
+    }
+
+}
