@@ -45,24 +45,8 @@ function getTopMemory() {
 
 function buildMemorySentence(memory) {
 
-    switch(memory.type) {
+    return `Du hast mir erzählt, dass ${memory.sentence}.`;
 
-        case "wish":
-
-            return `Du hast mir erzählt, dass du ${memory.value} möchtest.`;
-
-        case "activity":
-
-            return `Du hast mir erzählt, dass ${memory.sentence}.`;
-
-        case "interest":
-
-            return `Du hast mir erzählt, dass du ${memory.value} magst.`;
-
-        default:
-
-            return `Du hast mir von ${memory.value} erzählt.`;
-
-    }
+}
 
 }
