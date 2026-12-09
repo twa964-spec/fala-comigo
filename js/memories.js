@@ -40,3 +40,27 @@ function getTopMemory() {
     return sortedMemories[0];
 
 }
+
+function buildMemorySentence(memory) {
+
+    switch(memory.type) {
+
+        case "wish":
+
+            return `Du hast mir erzählt, dass du ${memory.value} möchtest.`;
+
+        case "activity":
+
+            return `Du hast mir erzählt, dass du gerne ${memory.value} machst.`;
+
+        case "interest":
+
+            return `Du hast mir erzählt, dass du ${memory.value} magst.`;
+
+        default:
+
+            return `Du hast mir von ${memory.value} erzählt.`;
+
+    }
+
+}
