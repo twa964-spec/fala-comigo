@@ -13,7 +13,7 @@ const memories = [
     },
 
     {
-         id: 2,
+        id: 2,
         type: "activity",
         value: "Wandern",
         sentence: "du gerne wanderst",
