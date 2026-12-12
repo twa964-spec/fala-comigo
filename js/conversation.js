@@ -1,10 +1,6 @@
-alert("conversation.js geladen");
-
 const topMemory = {
     sentence: "du gerne wanderst"
 };
-
-alert("topMemory gefunden");
 
 const conversationFlow = [
 
@@ -16,7 +12,8 @@ const conversationFlow = [
 
     {
         speaker: "camila",
-   
+
+        text:
     buildMemorySentence(topMemory)
     },
 
@@ -27,5 +24,3 @@ const conversationFlow = [
     }
 
 ];
-
-alert("conversationFlow erstellt");
