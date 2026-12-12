@@ -1,4 +1,8 @@
+alert("conversation.js geladen");
+
 const topMemory = getTopMemory();
+
+alert("topMemory gefunden");
 
 const conversationFlow = [
 
@@ -21,3 +25,5 @@ const conversationFlow = [
     }
 
 ];
+
+alert("conversationFlow erstellt");
