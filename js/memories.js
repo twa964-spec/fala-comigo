@@ -13,7 +13,7 @@ const memories = [
     value: "Rio de Janeiro besuchen",
     sentence: "du Rio de Janeiro besuchen möchtest",
     score: 95
-}
+},
 
     {
     id: 2,
@@ -21,7 +21,7 @@ const memories = [
     value: "Wandern",
     sentence: "du gerne wanderst",
     score: 75
-}
+},
 
    {
     id: 3,
