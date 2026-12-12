@@ -48,5 +48,3 @@ function buildMemorySentence(memory) {
     return `Du hast mir erzählt, dass ${memory.sentence}.`;
 
 }
-
-}
