@@ -1,6 +1,4 @@
-const topMemory = {
-    sentence: "du gerne wanderst"
-};
+const topMemory = getTopMemory();
 
 const conversationFlow = [
 
