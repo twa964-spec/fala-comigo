@@ -3,6 +3,8 @@
 // MEMORY ENGINE V1
 // =====================================
 
+alert("memories.js geladen");
+
 const memories = [
 
    {
