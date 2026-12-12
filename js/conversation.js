@@ -1,6 +1,8 @@
 alert("conversation.js geladen");
 
-const topMemory = getTopMemory();
+const topMemory = {
+    sentence: "du gerne wanderst"
+};
 
 alert("topMemory gefunden");
 
