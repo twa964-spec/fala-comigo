@@ -138,9 +138,12 @@ function renderConversation() {
 
     alert("renderConversation läuft");
     
-    if (typeof conversationFlow === "undefined") {
-        return;
-    }
+  alert("conversationFlow Typ: " + typeof conversationFlow);
+
+if (typeof conversationFlow === "undefined") {
+    alert("conversationFlow fehlt");
+    return;
+}
 
     container.innerHTML = "";
 
