@@ -14,7 +14,7 @@ const conversationFlow = [
         speaker: "camila",
 
         text:
-    buildMemorySentence(topMemory)
+    "TEST MEMORY"
     },
 
     {
