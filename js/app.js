@@ -135,8 +135,6 @@ function renderConversation() {
         );
 
     if (!container) return;
-    
-  alert("conversationFlow Typ: " + typeof conversationFlow);
 
 if (typeof conversationFlow === "undefined") {
    
