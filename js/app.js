@@ -136,6 +136,8 @@ function renderConversation() {
 
     if (!container) return;
 
+    alert("renderConversation läuft");
+    
     if (typeof conversationFlow === "undefined") {
         return;
     }
