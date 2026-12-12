@@ -14,7 +14,9 @@ const conversationFlow = [
         speaker: "camila",
 
         text:
-    "TEST MEMORY"
+   "Du hast mir erzählt, dass " +
+topMemory.sentence +
+"."
     },
 
     {
