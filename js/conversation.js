@@ -1,7 +1,5 @@
 const topMemory = getTopMemory();
 
-alert(JSON.stringify(topMemory));
-
 const conversationFlow = [
 
     {
