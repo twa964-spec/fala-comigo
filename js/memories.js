@@ -3,8 +3,6 @@
 // MEMORY ENGINE V1
 // =====================================
 
-alert("memories.js geladen");
-
 const memories = [
 
    {
@@ -44,8 +42,6 @@ function getTopMemory() {
     return sortedMemories[0];
 
 }
-
-alert("buildMemorySentence verfügbar");
 
 function buildMemorySentence(memory) {
 
