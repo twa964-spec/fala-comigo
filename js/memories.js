@@ -26,6 +26,13 @@ const memories = [
     type: "interest",
     value: "Bossa Nova",
     sentence: "du Bossa Nova magst",
+    score: 90
+},
+
+ {
+    id: 4,
+    value: "Julia aus Rio",
+    sentence: "du gerne mit Julia Portugiesisch sprichst",
     score: 96
 }
 ];
