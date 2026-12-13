@@ -15,6 +15,8 @@ function initApp() {
 
     setupNavigation();
 
+    renderMemoryCard();
+
 }
 
 function setupNavigation() {
