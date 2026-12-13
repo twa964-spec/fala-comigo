@@ -17,6 +17,8 @@ function initApp() {
 
     renderMemoryCard();
 
+    renderRelationshipCard();
+
 }
 
 function setupNavigation() {
