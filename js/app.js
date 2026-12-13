@@ -19,6 +19,8 @@ function initApp() {
 
     renderRelationshipCard();
 
+    renderRelationshipMemories();
+
 }
 
 function setupNavigation() {
