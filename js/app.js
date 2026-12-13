@@ -164,6 +164,23 @@ if (typeof conversationFlow === "undefined") {
     return;
 }
 
+function renderMemoryCard() {
+
+    const memoryElement =
+        document.getElementById(
+            "memory-card-text"
+        );
+
+    if (!memoryElement) return;
+
+    const topMemory =
+        getTopMemory();
+
+    memoryElement.textContent =
+        topMemory.sentence;
+
+}
+    
     container.innerHTML = "";
 
     conversationFlow.forEach(message => {
