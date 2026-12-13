@@ -252,3 +252,28 @@ function renderRelationshipCard() {
         " Gespräche";
 
 }
+
+function renderRelationshipMemories() {
+
+    const memoryList =
+        document.getElementById(
+            "relationship-memory-list"
+        );
+
+    if (!memoryList) return;
+
+    memoryList.innerHTML = "";
+
+    memories.forEach(memory => {
+
+        const item =
+            document.createElement("li");
+
+        item.textContent =
+            memory.value;
+
+        memoryList.appendChild(item);
+
+    });
+
+}
