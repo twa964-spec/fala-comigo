@@ -129,6 +129,27 @@ if (activeScreen) {
 // CONVERSATION RENDERING
 // =====================================
 
+function renderMemoryCard() {
+
+    const memoryElement =
+        document.getElementById(
+            "memory-card-text"
+        );
+
+    if (!memoryElement) return;
+
+    const topMemory =
+        getTopMemory();
+
+    memoryElement.textContent =
+        buildMemorySentence(topMemory)
+            .replace(
+                "Du hast mir erzählt, dass ",
+                ""
+            );
+
+}
+
 function renderConversation() {
 
     const container =
