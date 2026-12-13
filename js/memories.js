@@ -26,7 +26,7 @@ const memories = [
     type: "interest",
     value: "Bossa Nova",
     sentence: "du Bossa Nova magst",
-    score: 96
+    score: 80
 }
 ];
 
