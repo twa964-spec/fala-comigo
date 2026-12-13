@@ -207,3 +207,46 @@ function renderMemoryCard() {
     });
 
 }
+
+function renderRelationshipCard() {
+
+    const levelElement =
+        document.getElementById(
+            "relationship-level"
+        );
+
+    const memoryElement =
+        document.getElementById(
+            "relationship-memories"
+        );
+
+    const conversationElement =
+        document.getElementById(
+            "relationship-conversations"
+        );
+
+    if (
+        !levelElement ||
+        !memoryElement ||
+        !conversationElement
+    ) {
+        return;
+    }
+
+    levelElement.textContent =
+        "😊 " +
+        getRelationshipLevel(
+            relationship.score
+        );
+
+    memoryElement.textContent =
+        "💭 " +
+        relationship.memories +
+        " Erinnerungen";
+
+    conversationElement.textContent =
+        "🎙️ " +
+        relationship.conversations +
+        " Gespräche";
+
+}
