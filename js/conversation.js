@@ -1,5 +1,26 @@
 const topMemory = getTopMemory();
 
+const memoryOpeners = [
+
+    "Du hast mir erzählt, dass ",
+
+    "Ich habe daran gedacht, dass ",
+
+    "Neulich hast du erwähnt, dass ",
+
+    "Das erinnert mich daran, dass "
+
+];
+
+const randomOpener =
+
+    memoryOpeners[
+        Math.floor(
+            Math.random() *
+            memoryOpeners.length
+        )
+    ];
+
 const conversationFlow = [
 
     {
