@@ -29,14 +29,15 @@ const conversationFlow = [
         "Oi! 😊 Que bom te ver."
     },
 
-    {
-        speaker: "camila",
+  {
+    speaker: "camila",
 
-        text:
-   "Du hast mir erzählt, dass " +
-topMemory.sentence +
-"."
-    },
+    text:
+    randomOpener +
+    topMemory.sentence +
+    "."
+
+},
 
     {
         speaker: "camila",
