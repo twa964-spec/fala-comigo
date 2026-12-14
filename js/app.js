@@ -285,11 +285,8 @@ function renderRelationshipMemories() {
             : "";
 
         item.textContent =
-            badge +
-            memory.value +
-            " (" +
-            memory.score +
-            ")";
+    badge +
+    memory.value;
 
         memoryList.appendChild(
             item
