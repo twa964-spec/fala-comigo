@@ -21,6 +21,29 @@ const randomOpener =
         )
     ];
 
+const followUpQuestions = [
+
+    "Magst du mir mehr darüber erzählen?",
+
+    "Was gefällt dir daran besonders?",
+
+    "Wie bist du dazu gekommen?",
+
+    "Was bedeutet das für dich?",
+
+    "Erzähl mir mehr darüber."
+
+];
+
+const randomQuestion =
+
+    followUpQuestions[
+        Math.floor(
+            Math.random() *
+            followUpQuestions.length
+        )
+    ];
+
 const conversationFlow = [
 
     {
