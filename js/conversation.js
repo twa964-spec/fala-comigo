@@ -62,10 +62,12 @@ const conversationFlow = [
 
 },
 
-    {
-        speaker: "camila",
-        text:
-        "Magst du mir mehr darüber erzählen?"
-    }
+  {
+    speaker: "camila",
+
+    text:
+    randomQuestion
+
+}
 
 ];
