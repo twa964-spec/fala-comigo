@@ -264,15 +264,36 @@ function renderRelationshipMemories() {
 
     memoryList.innerHTML = "";
 
-    memories.forEach(memory => {
+    const sortedMemories =
+        [...memories]
+        .sort(
+            (a, b) =>
+            b.score - a.score
+        );
+
+    sortedMemories.forEach(
+        (memory, index) => {
 
         const item =
-            document.createElement("li");
+            document.createElement(
+                "li"
+            );
+
+        const badge =
+            index === 0
+            ? "⭐ "
+            : "";
 
         item.textContent =
-            memory.value;
+            badge +
+            memory.value +
+            " (" +
+            memory.score +
+            ")";
 
-        memoryList.appendChild(item);
+        memoryList.appendChild(
+            item
+        );
 
     });
 
