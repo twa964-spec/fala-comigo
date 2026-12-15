@@ -10,7 +10,7 @@ const memories = [
     type: "wish", 
     value: "Rio de Janeiro besuchen",
     sentence: "du Rio de Janeiro besuchen möchtest",
-    score: 95
+    score: 97
 },
 
     {
