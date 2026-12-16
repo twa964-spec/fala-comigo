@@ -456,14 +456,3 @@ function createMemoryFromInput(text) {
         return;
     }
 
-    addMemory(
-
-        text,
-
-        "du " + text,
-
-        "memory"
-
-    );
-
-}
