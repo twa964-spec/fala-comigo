@@ -21,6 +21,8 @@ function initApp() {
 
     renderRelationshipMemories();
 
+    setupTestMemoryButton();
+
 }
 
 function setupNavigation() {
