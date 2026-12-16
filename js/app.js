@@ -295,3 +295,35 @@ function renderRelationshipMemories() {
     });
 
 }
+
+function setupTestMemoryButton() {
+
+    const button =
+        document.getElementById(
+            "test-memory-button"
+        );
+
+    if (!button) return;
+
+    button.addEventListener(
+        "click",
+        () => {
+
+            addMemory(
+
+                "Salvador besuchen",
+
+                "du Salvador besuchen möchtest",
+
+                "wish"
+
+            );
+
+            renderMemoryCard();
+
+            renderRelationshipMemories();
+
+        }
+    );
+
+}
