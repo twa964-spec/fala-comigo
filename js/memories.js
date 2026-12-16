@@ -93,6 +93,10 @@ function addMemory(
 
     });
 
+ addRelationshipPoints(5);
+
+ addMemoryToRelationship();
+
  localStorage.setItem(
 
     "falaComigoMemories",
