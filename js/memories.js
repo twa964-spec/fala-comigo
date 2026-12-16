@@ -93,4 +93,12 @@ function addMemory(
 
     });
 
+ localStorage.setItem(
+
+    "falaComigoMemories",
+
+    JSON.stringify(memories)
+
+);
+
 }
