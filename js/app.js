@@ -325,6 +325,8 @@ function setupMemoryInput() {
 
         renderMemoryCard();
 
+        renderRelationshipCard();
+
         renderRelationshipMemories();
 
         input.value = "";
