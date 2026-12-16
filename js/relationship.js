@@ -13,6 +13,18 @@ const relationship = {
 
 };
 
+function addRelationshipPoints(points) {
+
+    relationship.score += points;
+
+}
+
+function addMemoryToRelationship() {
+
+    relationship.memories += 1;
+
+}
+
 function getRelationshipLevel(score) {
 
     if (score >= 200) {
