@@ -102,3 +102,33 @@ function addMemory(
 );
 
 }
+
+function addMemory(
+    value,
+    sentence,
+    type
+) {
+
+    memories.push({
+
+        id: Date.now(),
+
+        type: type,
+
+        value: value,
+
+        sentence: sentence,
+
+        score: 999
+
+    });
+
+    localStorage.setItem(
+
+        "falaComigoMemories",
+
+        JSON.stringify(memories)
+
+    );
+
+}
