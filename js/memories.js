@@ -55,3 +55,25 @@ function buildMemorySentence(memory) {
     return `Du hast mir erzählt, dass ${memory.sentence}.`;
 
 }
+
+function addMemory(
+    value,
+    sentence,
+    type
+) {
+
+    memories.push({
+
+        id: Date.now(),
+
+        type: type,
+
+        value: value,
+
+        sentence: sentence,
+
+        score: 50
+
+    });
+
+}
