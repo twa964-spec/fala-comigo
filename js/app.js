@@ -21,7 +21,7 @@ function initApp() {
 
     renderRelationshipMemories();
 
-    setupTestMemoryButton();
+    setupMemoryInput();
 
 }
 
@@ -298,32 +298,44 @@ function renderRelationshipMemories() {
 
 }
 
-function setupTestMemoryButton() {
+function setupMemoryInput() {
 
     const button =
         document.getElementById(
-            "test-memory-button"
+            "save-memory-button"
         );
 
-    if (!button) return;
+    const input =
+        document.getElementById(
+            "memory-input"
+        );
+
+    if (!button || !input) return;
 
     button.addEventListener(
         "click",
         () => {
 
+            const text =
+                input.value.trim();
+
+            if (!text) return;
+
             addMemory(
 
-                "Salvador besuchen",
+                text,
 
-                "du Salvador besuchen möchtest",
+                "du " + text,
 
-                "wish"
+                "memory"
 
             );
 
             renderMemoryCard();
 
             renderRelationshipMemories();
+
+            input.value = "";
 
         }
     );
