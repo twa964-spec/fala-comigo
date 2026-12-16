@@ -97,6 +97,10 @@ function addMemory(
 
  addMemoryToRelationship();
 
+ alert(
+    relationship.memories
+);
+
  localStorage.setItem(
 
     "falaComigoMemories",
