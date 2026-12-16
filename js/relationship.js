@@ -7,7 +7,7 @@ const relationship = {
 
     score: 120,
 
-    memories: 8,
+    memories: 99,
 
     conversations: 4
 
