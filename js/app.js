@@ -348,6 +348,75 @@ function createMemoryFromInput(text) {
         text.toLowerCase();
 
     if (
+        lower.startsWith("ich mag ")
+    ) {
+
+        const memoryValue =
+            text.replace(
+                /ich mag /i,
+                ""
+            );
+
+        addMemory(
+
+            memoryValue,
+
+            "du " +
+            memoryValue +
+            " magst",
+
+            "interest"
+
+        );
+
+        return;
+
+    }
+
+    if (
+        lower.startsWith("ich möchte ")
+    ) {
+
+        const memoryValue =
+            text.replace(
+                /ich möchte /i,
+                ""
+            );
+
+        addMemory(
+
+            memoryValue,
+
+            "du " +
+            memoryValue +
+            " möchtest",
+
+            "wish"
+
+        );
+
+        return;
+
+    }
+
+    addMemory(
+
+        text,
+
+        "du " + text,
+
+        "memory"
+
+    );
+
+}
+
+function createMemoryFromInput(text) {
+
+    const lower =
+        text.toLowerCase();
+
+    if (
         lower.includes("möchte")
     ) {
 
