@@ -245,7 +245,7 @@ function renderRelationshipCard() {
 
     memoryElement.textContent =
         "💭 " +
-        relationship.memories +
+         memories.length +
         " Erinnerungen";
 
     conversationElement.textContent =
