@@ -319,6 +319,8 @@ function setupTestMemoryButton() {
 
             );
 
+            alert(memories.length);
+
             renderMemoryCard();
 
             renderRelationshipMemories();
