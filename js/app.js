@@ -313,33 +313,24 @@ function setupMemoryInput() {
     if (!button || !input) return;
 
     button.addEventListener(
-        "click",
-        () => {
+    "click",
+    () => {
 
-            const text =
-                input.value.trim();
+        const text =
+            input.value.trim();
 
-            if (!text) return;
+        if (!text) return;
 
-            addMemory(
+        createMemoryFromInput(text);
 
-                text,
+        renderMemoryCard();
 
-                "du " + text,
+        renderRelationshipMemories();
 
-                "memory"
+        input.value = "";
 
-            );
-
-            renderMemoryCard();
-
-            renderRelationshipMemories();
-
-            input.value = "";
-
-        }
-    );
-
+    }
+);
 }
 
 function createMemoryFromInput(text) {
