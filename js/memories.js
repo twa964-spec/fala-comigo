@@ -37,6 +37,23 @@ const memories = [
 }
 ];
 
+const savedMemories =
+
+    localStorage.getItem(
+        "falaComigoMemories"
+    );
+
+if (savedMemories) {
+
+    memories.push(
+        ...JSON.parse(
+            savedMemories
+        )
+    );
+
+}
+
+
 // =====================================
 // MEMORY RETRIEVAL V1
 // =====================================
