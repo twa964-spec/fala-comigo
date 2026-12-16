@@ -341,3 +341,60 @@ function setupMemoryInput() {
     );
 
 }
+
+function createMemoryFromInput(text) {
+
+    const lower =
+        text.toLowerCase();
+
+    if (
+        lower.includes("möchte")
+    ) {
+
+        addMemory(
+
+            text,
+
+            text.replace(
+                "Ich möchte",
+                "du"
+            ) + " möchtest",
+
+            "wish"
+
+        );
+
+        return;
+    }
+
+    if (
+        lower.includes("mag")
+    ) {
+
+        addMemory(
+
+            text,
+
+            text.replace(
+                "Ich mag",
+                "du"
+            ) + " magst",
+
+            "interest"
+
+        );
+
+        return;
+    }
+
+    addMemory(
+
+        text,
+
+        "du " + text,
+
+        "memory"
+
+    );
+
+}
