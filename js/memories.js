@@ -72,7 +72,7 @@ function addMemory(
 
         sentence: sentence,
 
-        score: 50
+        score: 99
 
     });
 
