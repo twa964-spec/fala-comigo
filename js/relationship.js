@@ -23,6 +23,11 @@ function addMemoryToRelationship() {
 
     relationship.memories += 1;
 
+    alert(
+        "Neue Anzahl: " +
+        relationship.memories
+    );
+
 }
 
 function getRelationshipLevel(score) {
