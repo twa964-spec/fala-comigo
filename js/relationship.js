@@ -4,18 +4,35 @@
 // =====================================
 
 const relationship = {
-
     score: 120,
-
     memories: 8,
-
     conversations: 4
-
 };
+
+// Gespeicherten Relationship Score laden
+const savedRelationshipScore =
+    localStorage.getItem("falaComigoRelationshipScore");
+
+if (savedRelationshipScore !== null) {
+    const parsedScore = Number(savedRelationshipScore);
+
+    if (Number.isFinite(parsedScore) && parsedScore >= 0) {
+        relationship.score = parsedScore;
+    }
+}
 
 function addRelationshipPoints(points) {
 
+    if (!Number.isFinite(points) || points <= 0) {
+        return;
+    }
+
     relationship.score += points;
+
+    localStorage.setItem(
+        "falaComigoRelationshipScore",
+        String(relationship.score)
+    );
 
 }
 
