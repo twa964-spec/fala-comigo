@@ -97,10 +97,6 @@ function addMemory(
 
  addMemoryToRelationship();
 
- alert(
-    relationship.memories
-);
-
  localStorage.setItem(
 
     "falaComigoMemories",
@@ -108,35 +104,5 @@ function addMemory(
     JSON.stringify(memories)
 
 );
-
-}
-
-function addMemory(
-    value,
-    sentence,
-    type
-) {
-
-    memories.push({
-
-        id: Date.now(),
-
-        type: type,
-
-        value: value,
-
-        sentence: sentence,
-
-        score: 999
-
-    });
-
-    localStorage.setItem(
-
-        "falaComigoMemories",
-
-        JSON.stringify(memories)
-
-    );
 
 }
