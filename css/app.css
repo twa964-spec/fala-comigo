@@ -366,3 +366,36 @@ blockquote{
     outline: 3px solid #93c5fd;
     outline-offset: 2px;
 }
+
+/* =====================================
+   Sprint 11.1 - Conversation Input Fix
+   ===================================== */
+
+#conversation-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+#conversation-text {
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+    padding: 15px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 16px;
+    background: white;
+    font-size: 16px;
+}
+
+#conversation-input #send-message {
+    flex: 0 0 auto;
+    width: auto;
+    padding: 15px 18px;
+    border-radius: 16px;
+    background: #009c6b;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
