@@ -115,15 +115,26 @@
 
         </section>
 
-        <section id="conversation-input">
+       <section id="conversation-input">
 
-            <button>
+    <form id="conversation-form">
 
-                🎤 Mikrofon
+        <input
+            type="text"
+            id="conversation-text"
+            placeholder="Schreibe Camila..."
+            autocomplete="off"
+            aria-label="Deine Nachricht an Camila"
+            required
+        >
 
-            </button>
+        <button type="submit" id="send-message">
+            ➤ Senden
+        </button>
 
-        </section>
+    </form>
+
+</section>
 
     </main>
 
