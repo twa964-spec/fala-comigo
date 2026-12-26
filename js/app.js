@@ -23,6 +23,8 @@ function initApp() {
 
     setupMemoryInput();
 
+    setupConversationInput();
+
 }
 
 function setupNavigation() {
