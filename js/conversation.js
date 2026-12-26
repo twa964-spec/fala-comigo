@@ -89,6 +89,41 @@ function generateCamilaResponse(userText) {
     const text = userText.toLowerCase().trim();
 
     // =====================================
+// SPRINT 11.3
+// MEMORY CONTEXT
+// =====================================
+
+// Prüfen, ob Camila Julia bereits kennt
+const juliaMemory = memories.find(memory => {
+
+    const value = memory.value.toLowerCase();
+
+    return value.includes("julia");
+
+});
+
+// Portugiesischunterricht + Julia-Erinnerung
+if (
+    juliaMemory &&
+    (
+        text.includes("unterricht") ||
+        text.includes("portugiesischstunde") ||
+        text.includes("sprachstunde")
+    )
+) {
+
+    currentConversationTopic = "portuguese";
+
+    lastConversationDetail = "julia";
+
+    return (
+        "Ah, ist das wieder deine Stunde mit Julia aus Rio? 😊 " +
+        "Was besprecht ihr diesmal?"
+    );
+
+}
+
+    // =====================================
     // 1. JULIA
     // =====================================
 
