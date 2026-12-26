@@ -89,6 +89,63 @@ function generateCamilaResponse(userText) {
     const text = userText.toLowerCase().trim();
 
     // =====================================
+// SPRINT 11.4
+// RELEVANTE ERINNERUNG VERWENDEN
+// =====================================
+
+const relevantMemory =
+    findRelevantMemory(userText);
+
+if (relevantMemory) {
+
+    const value =
+        relevantMemory.value.toLowerCase();
+
+    // Musik
+    if (value.includes("bossa nova")) {
+
+        currentConversationTopic = "music";
+
+        return (
+            "War das vielleicht Bossa Nova? 😊 " +
+            "Du hast mir erzählt, dass du diese Musik magst."
+        );
+
+    }
+
+    // Reisen
+    if (
+        value.includes("rio") ||
+        value.includes("salvador")
+    ) {
+
+        currentConversationTopic = "brazil";
+
+        return (
+            "Denkst du dabei an " +
+            relevantMemory.value +
+            "? 🇧🇷 " +
+            "Du hast mir erzählt, dass dich dieser Ort interessiert."
+        );
+
+    }
+
+    // Wandern
+    if (value.includes("wandern")) {
+
+        currentConversationTopic = "outdoor";
+
+        return (
+            "Que legal! 😊 " +
+            "Du hast mir erzählt, dass du gerne wanderst. " +
+            "Wo warst du diesmal unterwegs?"
+        );
+
+    }
+
+}
+
+    // =====================================
 // SPRINT 11.3
 // MEMORY CONTEXT
 // =====================================
