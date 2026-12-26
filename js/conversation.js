@@ -71,3 +71,52 @@ const conversationFlow = [
 }
 
 ];
+
+// =====================================
+// CAMILA RESPONSE ENGINE V1
+// Sprint 11.1
+// =====================================
+
+function generateCamilaResponse(userText) {
+
+    const text = userText.toLowerCase();
+
+    // Wandern und Spaziergänge
+    if (
+        text.includes("wander") ||
+        text.includes("spazier") ||
+        text.includes("see")
+    ) {
+        return "Que legal! 😊 Was gefällt dir an solchen Ausflügen besonders?";
+    }
+
+    // Brasilien und Reisen
+    if (
+        text.includes("brasilien") ||
+        text.includes("rio") ||
+        text.includes("reise")
+    ) {
+        return "Ah, Brasil! 🇧🇷 Was fasziniert dich daran besonders?";
+    }
+
+    // Musik
+    if (
+        text.includes("musik") ||
+        text.includes("bossa nova") ||
+        text.includes("samba")
+    ) {
+        return "Adoro música brasileira! 🎶 Wie hast du diese Musik entdeckt?";
+    }
+
+    // Portugiesisch
+    if (
+        text.includes("portugiesisch") ||
+        text.includes("julia") ||
+        text.includes("lernen")
+    ) {
+        return "Que interessante! 😊 Was macht dir beim Portugiesischlernen am meisten Freude?";
+    }
+
+    // Allgemeine Antwort
+    return "Interessant! 😊 Erzähl mir ein bisschen mehr darüber.";
+}
