@@ -406,4 +406,62 @@ function createMemoryFromInput(text) {
 
 }
 
+// =====================================
+// CONVERSATION INPUT
+// Sprint 11.1
+// =====================================
 
+function setupConversationInput() {
+
+    const form =
+        document.getElementById("conversation-form");
+
+    const input =
+        document.getElementById("conversation-text");
+
+    const container =
+        document.getElementById("conversation-history");
+
+    if (!form || !input || !container) return;
+
+    form.addEventListener("submit", (event) => {
+
+        event.preventDefault();
+
+        const text = input.value.trim();
+
+        if (!text) return;
+
+        // Nutzerantwort anzeigen
+        const userBubble =
+            document.createElement("article");
+
+        userBubble.className = "user-message";
+
+        userBubble.textContent = text;
+
+        container.appendChild(userBubble);
+
+        // Camila antwortet
+        const camilaBubble =
+            document.createElement("article");
+
+        camilaBubble.className = "camila-message";
+
+        camilaBubble.textContent =
+            generateCamilaResponse(text);
+
+        container.appendChild(camilaBubble);
+
+        // Eingabe leeren
+        input.value = "";
+
+        // Zum neuesten Beitrag scrollen
+        camilaBubble.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+
+    });
+
+}
