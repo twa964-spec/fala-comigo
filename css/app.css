@@ -326,3 +326,43 @@ blockquote{
     }
 
 }
+
+/* =====================================
+   CONVERSATION INPUT
+   Sprint 11.1
+   ===================================== */
+
+#conversation-form {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+#conversation-text {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 16px;
+    font-size: 16px;
+    background: white;
+}
+
+#send-message {
+    width: auto;
+    flex-shrink: 0;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 16px;
+    background: #009c6b;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#conversation-text:focus-visible,
+#send-message:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
+}
