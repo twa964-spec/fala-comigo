@@ -73,50 +73,181 @@ const conversationFlow = [
 ];
 
 // =====================================
-// CAMILA RESPONSE ENGINE V1
-// Sprint 11.1
+// FALA COMIGO
+// SPRINT 11.2
+// CONVERSATION CONTEXT V1
 // =====================================
+
+// Aktuelles Gesprächsthema
+let currentConversationTopic = null;
+
+// Letztes erkanntes Detail
+let lastConversationDetail = null;
 
 function generateCamilaResponse(userText) {
 
-    const text = userText.toLowerCase();
+    const text = userText.toLowerCase().trim();
 
-    // Wandern und Spaziergänge
-    if (
-        text.includes("wander") ||
-        text.includes("spazier") ||
-        text.includes("see")
-    ) {
-        return "Que legal! 😊 Was gefällt dir an solchen Ausflügen besonders?";
+    // =====================================
+    // 1. JULIA
+    // =====================================
+
+    if (text.includes("julia")) {
+
+        currentConversationTopic = "portuguese";
+
+        lastConversationDetail = "julia";
+
+        return (
+            "Ah, Julia aus Rio! 😊 " +
+            "Was gefällt dir an euren Gesprächen besonders?"
+        );
     }
 
-    // Brasilien und Reisen
+    // =====================================
+    // 2. PORTUGIESISCH
+    // =====================================
+
+    if (
+        text.includes("portugiesisch") ||
+        text.includes("portugiesischlernen")
+    ) {
+
+        currentConversationTopic = "portuguese";
+
+        return (
+            "Que interessante! 😊 " +
+            "Was macht dir beim Portugiesischlernen " +
+            "am meisten Freude?"
+        );
+    }
+
+    // =====================================
+    // 3. KONVERSATION
+    // =====================================
+
+    if (
+        text.includes("konversation") ||
+        text.includes("gespräch") ||
+        text.includes("unterhalten")
+    ) {
+
+        if (currentConversationTopic === "portuguese") {
+
+            return (
+                "Ah, du unterhältst dich also " +
+                "besonders gerne! 😊 " +
+                "Mit wem sprichst du normalerweise Portugiesisch?"
+            );
+
+        }
+
+        currentConversationTopic = "conversation";
+
+        return (
+            "Das kann ich gut verstehen! 😊 " +
+            "Was macht für dich ein gutes Gespräch aus?"
+        );
+    }
+
+    // =====================================
+    // 4. REISEN UND BRASILIEN
+    // =====================================
+
     if (
         text.includes("brasilien") ||
         text.includes("rio") ||
         text.includes("reise")
     ) {
-        return "Ah, Brasil! 🇧🇷 Was fasziniert dich daran besonders?";
+
+        currentConversationTopic = "brazil";
+
+        return (
+            "Ah, Brasil! 🇧🇷 " +
+            "Was fasziniert dich daran besonders?"
+        );
     }
 
-    // Musik
+    // =====================================
+    // 5. MUSIK
+    // =====================================
+
     if (
         text.includes("musik") ||
         text.includes("bossa nova") ||
         text.includes("samba")
     ) {
-        return "Adoro música brasileira! 🎶 Wie hast du diese Musik entdeckt?";
+
+        currentConversationTopic = "music";
+
+        return (
+            "Adoro música brasileira! 🎶 " +
+            "Wie hast du diese Musik entdeckt?"
+        );
     }
 
-    // Portugiesisch
+    // =====================================
+    // 6. WANDERN
+    // =====================================
+
     if (
-        text.includes("portugiesisch") ||
-        text.includes("julia") ||
-        text.includes("lernen")
+        text.includes("wander") ||
+        text.includes("spazier") ||
+        text.includes("see")
     ) {
-        return "Que interessante! 😊 Was macht dir beim Portugiesischlernen am meisten Freude?";
+
+        currentConversationTopic = "outdoor";
+
+        return (
+            "Que legal! 😊 " +
+            "Was gefällt dir an solchen Ausflügen besonders?"
+        );
     }
 
-    // Allgemeine Antwort
-    return "Interessant! 😊 Erzähl mir ein bisschen mehr darüber.";
+    // =====================================
+    // 7. KONTEXT BEIBEHALTEN
+    // =====================================
+
+    if (currentConversationTopic === "portuguese") {
+
+        return (
+            "Das klingt interessant! 😊 " +
+            "Was gefällt dir daran besonders?"
+        );
+    }
+
+    if (currentConversationTopic === "brazil") {
+
+        return (
+            "Brasil é especial mesmo! 🇧🇷 " +
+            "Was würdest du dort besonders gerne erleben?"
+        );
+    }
+
+    if (currentConversationTopic === "music") {
+
+        return (
+            "Que legal! 🎶 " +
+            "Gibt es einen brasilianischen Künstler, " +
+            "den du besonders magst?"
+        );
+    }
+
+    if (currentConversationTopic === "outdoor") {
+
+        return (
+            "Das klingt schön! 😊 " +
+            "Gibt es einen Ort, an den du besonders gerne zurückkehrst?"
+        );
+    }
+
+    // =====================================
+    // 8. ALLGEMEINE ANTWORT
+    // =====================================
+
+    return (
+        "Interessant! 😊 " +
+        "Erzähl mir ein bisschen mehr darüber."
+    );
+
 }
