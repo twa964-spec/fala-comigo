@@ -286,3 +286,87 @@ if (
     );
 
 }
+
+// =====================================
+// SPRINT 11.4
+// CONTEXTUAL MEMORY RETRIEVAL
+// =====================================
+
+function findRelevantMemory(userText) {
+
+    const text = userText.toLowerCase();
+
+    const memoryRules = [
+
+        {
+            keywords: [
+                "musik",
+                "bossa nova",
+                "samba"
+            ],
+
+            memoryKeywords: [
+                "bossa nova",
+                "musik"
+            ]
+        },
+
+        {
+            keywords: [
+                "reise",
+                "reisen",
+                "urlaub",
+                "brasilien"
+            ],
+
+            memoryKeywords: [
+                "rio",
+                "salvador",
+                "brasilien"
+            ]
+        },
+
+        {
+            keywords: [
+                "wandern",
+                "wanderung",
+                "spazieren"
+            ],
+
+            memoryKeywords: [
+                "wandern"
+            ]
+        }
+
+    ];
+
+    for (const rule of memoryRules) {
+
+        const topicMatches =
+            rule.keywords.some(keyword =>
+                text.includes(keyword)
+            );
+
+        if (!topicMatches) continue;
+
+        const matchingMemory =
+            memories.find(memory => {
+
+                const value =
+                    memory.value.toLowerCase();
+
+                return rule.memoryKeywords.some(
+                    keyword => value.includes(keyword)
+                );
+
+            });
+
+        if (matchingMemory) {
+            return matchingMemory;
+        }
+
+    }
+
+    return null;
+
+}
